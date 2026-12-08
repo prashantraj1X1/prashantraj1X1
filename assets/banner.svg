@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font: 800 54px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }
+    .sub  { font: 400 22px 'Courier New', monospace; fill: #94a3b8; }
+    .fade { animation: fade 1.2s ease-out both; }
+    .fade2 { animation: fade 1.2s ease-out .4s both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  </style>
+  <rect width="1000" height="260" rx="16" fill="url(#bg)"/>
+  <circle cx="880" cy="60" r="90" fill="#fb923c" opacity="0.08"/>
+  <circle cx="940" cy="210" r="60" fill="#f43f5e" opacity="0.08"/>
+  <text x="500" y="125" text-anchor="middle" class="name fade">PRASHANT RAJ</text>
+  <text x="500" y="170" text-anchor="middle" class="sub fade2">AI/ML Engineer | Full-Stack Developer</text>
+</svg>
