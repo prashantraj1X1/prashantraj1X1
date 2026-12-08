@@ -1,4 +1,8 @@
-# Hey, I'm Prashant Raj 👋
+<img src="./assets/banner.svg" width="100%" alt="Prashant Raj, AI/ML Engineer and Full-Stack Developer"/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=700&color=FB923C&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I'm+Prashant+Raj+%F0%9F%91%8B;I+build+full-stack+apps+and+ML+systems.;Exploring+computer+vision+and+AI." alt="typing"/>
+</div>
 
 <div align="center">
   
